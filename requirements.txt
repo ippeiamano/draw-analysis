@@ -1,0 +1,10 @@
+torch
+timm
+transformers
+pillow
+pandas
+numpy
+scipy
+seaborn
+matplotlib
+tqdm
